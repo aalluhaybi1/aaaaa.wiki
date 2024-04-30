@@ -51,12 +51,12 @@ Welcome to the aaaaa wiki!
 
 ***
 > ### These Express.js routes handle POST requests for updating and deleting names. Upon receiving a request to update a name, the server invokes the updateName function with the provided data. If successful, it redirects to the 'tp' route; otherwise, it logs an error and sends a 500 Internal Server Error status. Similarly, when a request to delete a name is received, the server calls the deleteName function with the provided devId. Upon success, it redirects to the 'tp' route, and in case of an error, it logs the error and sends a 500 status response.
-![Screenshot 2024-04-29 203126](https://github.com/aalluhaybi1/Sturdy-Train-Team7/assets/156353608/11799a00-5db6-4243-99f4-5a9f52470ef4)
+![Screenshot 2024-04-29 203126](https://github.com/aalluhaybi1/Sturdy-Train-Team7/assets/156353608/11799a00-5db6-4243-99f4-5a9f52470ef4) ... ![Screenshot 2024-04-22 060713](https://github.com/aalluhaybi1/Sturdy-Train-Team7/assets/156353463/662e07f4-6bcb-4fc6-84ab-d74e6c829f8e)
+
 
 ***
 
 ## 3. After you get to Florence now you have to find a house so we going to go Housing section: 
-![Screenshot 2024-04-22 060713](https://github.com/aalluhaybi1/Sturdy-Train-Team7/assets/156353463/662e07f4-6bcb-4fc6-84ab-d74e6c829f8e)
 
 ***
 
